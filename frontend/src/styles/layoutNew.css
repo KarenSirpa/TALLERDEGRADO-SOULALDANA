@@ -1,0 +1,42 @@
+.layout {
+  min-height: 100vh;
+  position: relative;
+  background-color: #f8f9fa;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.layout-content {
+  min-width: 0;
+  width: 100%;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+  margin-left: 0;
+}
+
+@media (min-width: 992px) {
+  .layout-content {
+    margin-left: 0;
+  }
+
+  .layout-content.sidebar-open {
+    margin-left: 280px;
+  }
+}
+
+@media (max-width: 991px) {
+  .layout-content.sidebar-open {
+    margin-left: 0;
+  }
+}
+
+.main-content {
+  padding: 2rem;
+  min-height: calc(100vh - 64px);
+}
+
+.content-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+}

@@ -1,0 +1,44 @@
+/* Protección de Lightbox */
+
+/* Deshabilitar click derecho, arrastrar y seleccionar en todo el lightbox */
+div[class*="lightbox"],
+div[class*="Lightbox"],
+div[role="dialog"] {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Protección específica para imágenes dentro del lightbox */
+div[class*="lightbox"] img,
+div[class*="Lightbox"] img,
+div[role="dialog"] img {
+  -webkit-user-drag: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* Protección para contenedores de lienzo/canvas del lightbox */
+div[class*="lightbox"] canvas,
+div[class*="Lightbox"] canvas,
+div[role="dialog"] canvas {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Protección para elementos SVG */
+div[class*="lightbox"] svg,
+div[class*="Lightbox"] svg,
+div[role="dialog"] svg {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}

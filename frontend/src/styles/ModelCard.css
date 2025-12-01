@@ -1,0 +1,48 @@
+.modelo-carousel-container .swiper {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.modelo-carousel-container .swiper-button-next,
+.modelo-carousel-container .swiper-button-prev {
+    color: #fff;
+    background: rgba(0,0,0,0.5);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+}
+
+.modelo-carousel-container .swiper-button-next:hover,
+.modelo-carousel-container .swiper-button-prev:hover {
+    background: rgba(0,0,0,0.7);
+}
+
+.modelo-carousel-container .swiper-button-next:after,
+.modelo-carousel-container .swiper-button-prev:after {
+    font-size: 18px;
+}
+
+.modelo-carousel-container .swiper-pagination-bullet {
+    background: #fff;
+    opacity: 0.8;
+}
+
+.modelo-carousel-container .swiper-pagination-bullet-active {
+    background: #fff;
+    opacity: 1;
+}
+
+.modelo-imagen-perfil {
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    pointer-events: auto;
+}
+
+.modelo-imagen-perfil:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
